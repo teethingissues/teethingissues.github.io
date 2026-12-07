@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://teethingissues.com/websites/">
+<meta property="og:title" content="Websites for local businesses: see yours before you pay">
+<meta property="og:image" content="https://teethingissues.com/websites/example.jpg">
+<title>Websites for local businesses | Teething Issues</title>
+<meta name="description" content="We build your website first, so you see it before you pay. £1,000 to set up, £100 a month to keep it up to date and easy to find on Google and ChatGPT. Web address and hosting included. Cancel any time.">
+<link rel="icon" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Teething Issues for local (non-dental) businesses. Live 7 Dec 2026 (Ruby). */
+:root{--bg:#E7E1D6;--panel:rgba(255,255,255,.6);--line:rgba(51,46,39,.13);--ink:#332E27;--dim:#6F655A;--taupe:#8C7A62;--gold:#D8BE8E;--cream:#F7F1E4}
+*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:300 17px/1.6 "Jost",-apple-system,"Segoe UI",sans-serif;background:radial-gradient(1200px 700px at 50% 0,#F4EFE6 0%,#E7E1D6 70%) no-repeat,#E7E1D6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:9;width:min(980px,calc(100vw - 32px));display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--ink);color:var(--cream);border-radius:999px;padding:9px 10px 9px 26px;box-shadow:0 10px 30px rgba(51,46,39,.25)}
+nav .name{font:500 22px "Cormorant Garamond",serif;white-space:nowrap}
+nav .links{display:flex;gap:26px;font:400 16px "Jost"}nav .links a{opacity:.9}
+.pill{display:inline-block;border-radius:999px;padding:12px 24px;font:500 16px "Jost";white-space:nowrap;border:0;cursor:pointer}
+.pill.light{background:var(--cream);color:var(--ink)}.pill.gold{background:var(--gold);color:var(--ink)}.pill.dark{background:var(--ink);color:var(--cream)}.pill.line{border:1px solid var(--taupe);color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+section{padding:44px 0}
+.eyebrow{font:500 12px "Jost";letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);margin:0 0 12px}
+h1{font:600 clamp(40px,6.4vw,72px)/1.03 "Cormorant Garamond",serif;margin:0;text-wrap:balance}
+h2{font:600 clamp(30px,4.2vw,44px)/1.1 "Cormorant Garamond",serif;margin:0 0 10px;text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--taupe)}
+h3{font:600 26px/1.15 "Cormorant Garamond",serif;margin:0 0 6px}
+.hero{padding-top:128px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:36px;align-items:center}
+.hero p.sub{font-size:20px;color:var(--dim);margin:18px 0 24px;max-width:34ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.by{margin-top:20px;font-size:14px;color:var(--dim)}.by b{font-weight:500;color:var(--ink)}
+/* the picture: a website drawn in a browser window */
+.screen{background:#fff;border-radius:22px;box-shadow:0 30px 70px rgba(51,46,39,.22);overflow:hidden;border:1px solid rgba(255,255,255,.8);transform:rotate(1.2deg)}
+.bar{display:flex;align-items:center;gap:6px;padding:11px 14px;background:#EFE9DE}.bar i{width:10px;height:10px;border-radius:50%;background:#CFC5B4}.bar span{margin-left:10px;flex:1;background:#fff;border-radius:999px;font-size:12px;color:var(--dim);padding:4px 12px}
+.site{padding:0}.site .top{background:linear-gradient(140deg,#3A342C,#5B4E3E);color:var(--cream);padding:30px 26px 34px}
+.site .top small{letter-spacing:.2em;text-transform:uppercase;font-size:10px;color:var(--gold)}
+.site .top b{display:block;font:600 34px/1.05 "Cormorant Garamond",serif;margin:8px 0 14px}.site .top b em{font-style:italic;color:var(--gold);font-weight:500}
+.site .top u{display:inline-block;text-decoration:none;background:var(--gold);color:var(--ink);border-radius:999px;padding:7px 16px;font:500 13px "Jost"}
+.site .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:16px 18px 20px}.site .row div{background:#F4EFE6;border-radius:12px;padding:12px;font-size:12px;color:var(--dim)}.site .row div b{display:block;color:var(--ink);font-weight:500;font-size:13px}
+.note{position:relative;margin:16px 0 0 auto;width:max-content;max-width:90%;background:var(--ink);color:var(--cream);border-radius:16px;padding:10px 16px;font-size:14px;box-shadow:0 12px 30px rgba(51,46,39,.3)}.note b{color:var(--gold);font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.card{background:var(--panel);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.75);border-radius:26px;padding:24px;box-shadow:0 12px 40px rgba(51,46,39,.07)}
+.card .n{font:600 40px/1 "Cormorant Garamond",serif;color:var(--taupe);margin-bottom:10px}.card p{margin:0;color:var(--dim)}
+.price{background:var(--ink);color:var(--cream);border-radius:30px;padding:40px 36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;box-shadow:0 20px 60px rgba(51,46,39,.28)}
+.price h2{color:var(--cream)}.price h2 em{color:var(--gold)}.price p{color:#D9CFBD;margin:0 0 18px}
+.fig{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fig div{border:1px solid rgba(216,190,142,.35);border-radius:20px;padding:18px}.fig b{display:block;font:600 44px/1 "Cormorant Garamond",serif;color:var(--gold)}.fig span{font-size:14px;color:#D9CFBD}
+ul.ticks{list-style:none;margin:16px 0 0;padding:0;font-size:16px}ul.ticks li{padding:5px 0 5px 22px;position:relative;color:#E9DFCB}ul.ticks li:before{content:"";position:absolute;left:0;top:14px;width:10px;height:2px;background:var(--gold)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:30px;align-items:center}
+.about .logo{width:300px;height:300px;border-radius:50%;display:block;margin:0 auto;box-shadow:0 10px 34px rgba(51,46,39,.14)}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font:500 19px "Jost";list-style:none;display:flex;justify-content:space-between;gap:16px}summary:after{content:"+";color:var(--taupe);font-size:24px;line-height:1}details[open] summary:after{content:"–"}summary::-webkit-details-marker{display:none}details p{margin:10px 0 0;color:var(--dim);max-width:70ch}
+.end{text-align:center}.end .btns{justify-content:center;margin-top:20px}
+footer{padding:26px 16px 40px;text-align:center;font-size:13px;color:var(--dim)}
+@media (max-width:860px){nav .links{display:none}nav{padding-left:20px}.hero{grid-template-columns:1fr;padding-top:104px;gap:28px}.cards{grid-template-columns:1fr}.price{grid-template-columns:1fr;padding:30px 22px}.about{grid-template-columns:1fr;text-align:center}.price>div:first-child{display:contents}.price .eyebrow{order:1}.price h2{order:2}.price>div:first-child p{order:3}.price>div:last-child{order:4}.price .pill{order:5;justify-self:start}.about .logo{width:220px;height:220px}.screen{transform:none}section{padding:34px 0}.site .top b{font-size:28px}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "Websites for local businesses",
+ "serviceType": "Website design and Google and ChatGPT visibility for local businesses",
+ "provider": {
+  "@type": "Organization",
+  "name": "Teething Issues",
+  "url": "https://teethingissues.com/",
+  "telephone": "+44 20 3869 8658"
+ },
+ "areaServed": "GB",
+ "url": "https://teethingissues.com/websites/",
+ "description": "We build your website first, so you see it before you pay, then keep it up to date and easy to find on Google and ChatGPT.",
+ "offers": [
+  {
+   "@type": "Offer",
+   "price": "1000",
+   "priceCurrency": "GBP",
+   "description": "Set up, to put the website live"
+  },
+  {
+   "@type": "Offer",
+   "price": "100",
+   "priceCurrency": "GBP",
+   "description": "Per month, to look after it. Cancel any time with 30 days' notice."
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Do I really see my website before I pay?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Teething Issues builds a first version of your website from what is already public about your business, and sends you a private link. There is no charge to look. You pay only if you decide to put it live."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does it cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "£1,000 once, to finish your website and put it live. Then £100 a month, which keeps the website online and working, covers the changes you ask for, and keeps your website clear and up to date for people searching on Google and ChatGPT. Your web address and hosting are included, so there is nothing else to pay."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I cancel the £100 a month?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, any time, with 30 days' notice. The website is yours to keep, because you paid for it. What stops is the looking after: the booking link, the changes we make for you, and the work that keeps you clear for Google and ChatGPT."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does \"found on ChatGPT\" mean?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "More and more people ask ChatGPT questions such as \"who is a good electrician near me\". ChatGPT can only name businesses it can read and understand. Teething Issues writes and sets up your website so that it is clear what you do, where you are and how to reach you. Read our guide: how to get your business recommended by ChatGPT ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who are Teething Issues?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Teething Issues Ltd is a UK company whose founder managed busy local businesses for more than 15 years. It builds websites for local businesses of every kind and helps them get found."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I start?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Send a WhatsApp message with your business name, or book a chat. That is all we need to build your first version."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav><a class="name" href="/">Teething Issues</a><span class="links"><a href="#how">How it works</a><a href="#price">Price</a><a href="#questions">Questions</a></span><a class="pill light" href="https://wa.me/447404735267?text=Hi%2C%20please%20show%20me%20a%20website%20for%20my%20business.%20We%20are%3A%20">Show me my website</a></nav>
+
+<div class="wrap">
+<section class="hero">
+  <div>
+    <p class="eyebrow">For local business owners</p>
+    <h1>See your new website <em>before you pay a penny.</em></h1>
+    <p class="sub">We build it first. You look. Then we keep it easy to find on Google and ChatGPT, so the next customer can ring you.</p>
+    <div class="btns"><a class="pill dark" href="https://wa.me/447404735267?text=Hi%2C%20please%20show%20me%20a%20website%20for%20my%20business.%20We%20are%3A%20">Show me my website</a><a class="pill line" href="https://calendar.app.google/gsEyVw731jEvTGPy9">Book a chat</a></div>
+    <p class="by">Run by <b>our founder</b>, who spent 15+ years managing busy local businesses.</p>
+  </div>
+  <div>
+    <div class="screen" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i><span>fernandstone.example</span></div>
+      <img src="example.jpg" alt="An example website for a made-up garden business" style="display:block;width:100%">
+    </div>
+    <div class="note">An example we built. Yours is ready <b>before</b> you decide.</div>
+  </div>
+</section>
+
+<section id="how">
+  <p class="eyebrow">How it works</p>
+  <h2>Three steps, <em>and the first is on us.</em></h2>
+  <div class="cards">
+    <div class="card"><div class="n">1</div><h3>We build it</h3><p>From what is already out there about your business: your name, your work, your reviews. You do nothing.</p></div>
+    <div class="card"><div class="n">2</div><h3>You look</h3><p>A private link, on your phone. Have a look round, no charge. Tell us what you would change.</p></div>
+    <div class="card"><div class="n">3</div><h3>It goes live</h3><p>Say yes and it goes live. Then we keep it up to date and easy to find for people searching for what you do.</p></div>
+  </div>
+</section>
+
+<section>
+  <p class="eyebrow">What changes for you</p>
+  <h2>The customer who was searching <em>finds you.</em></h2>
+  <div class="cards">
+    <div class="card"><h3>On Google</h3><p>Built so that when someone nearby searches for what you do, Google can show you, with your number one tap away.</p></div>
+    <div class="card"><h3>On ChatGPT</h3><p>More people now ask ChatGPT who to use. We set your website up so ChatGPT can read it and name you.</p></div>
+    <div class="card"><h3>Off your plate</h3><p>New photo, new price, new opening hours: send us a message and it is done for you.</p></div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="price">
+    <div>
+      <p class="eyebrow" style="color:var(--gold)">The price</p>
+      <h2>Two prices. <em>Nothing hidden.</em></h2>
+      <p>No charge to see your website. You only pay if you want it live.</p>
+      <a class="pill gold" href="https://wa.me/447404735267?text=Hi%2C%20please%20show%20me%20a%20website%20for%20my%20business.%20We%20are%3A%20">Show me my website</a>
+    </div>
+    <div>
+      <div class="fig"><div><b>£1,000</b><span>once, to put it live</span></div><div><b>£100</b><span>a month, to look after it</span></div></div>
+      <ul class="ticks"><li>Your website kept online and working</li><li>Changes made for you when you ask</li><li>Kept clear and up to date for Google and ChatGPT</li><li>Your web address and hosting included</li><li>Cancel any time with 30 days' notice. The website stays yours</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <img class="logo" src="logo-round.png" alt="Teething Issues">
+  <div>
+    <p class="eyebrow">Who is behind it</p>
+    <h2>Every business has <em>teething issues.</em></h2>
+    <p>Our founder spent more than 15 years managing busy local businesses, where a phone that did not ring meant an empty diary. Now Teething Issues helps local businesses of every kind get found.</p>
+    <p style="color:var(--dim)">You deal with a person, not a ticket number. And you are looking at our work: we built this website too.</p>
+  </div>
+</section>
+
+<section id="questions">
+  <p class="eyebrow">Questions</p>
+  <h2>Asked <em>most often.</em></h2>
+  <details><summary>Do I really see my website before I pay?</summary><p>Yes. Teething Issues builds a first version of your website from what is already public about your business, and sends you a private link. There is no charge to look. You pay only if you decide to put it live.</p></details>
+  <details><summary>What does it cost?</summary><p>£1,000 once, to finish your website and put it live. Then £100 a month, which keeps the website online and working, covers the changes you ask for, and keeps your website clear and up to date for people searching on Google and ChatGPT. Your web address and hosting are included, so there is nothing else to pay.</p></details>
+  <details><summary>Can I cancel the £100 a month?</summary><p>Yes, any time, with 30 days' notice. The website is yours to keep, because you paid for it. What stops is the looking after: the booking link, the changes we make for you, and the work that keeps you clear for Google and ChatGPT.</p></details>
+  <details><summary>What does "found on ChatGPT" mean?</summary><p>More and more people ask ChatGPT questions such as "who is a good electrician near me". ChatGPT can only name businesses it can read and understand. Teething Issues writes and sets up your website so that it is clear what you do, where you are and how to reach you. <a href="/get-your-business-recommended-by-chatgpt/" style="text-decoration:underline;text-underline-offset:3px">Read our guide: how to get your business recommended by ChatGPT</a>.</p></details>
+  <details><summary>Who are Teething Issues?</summary><p>Teething Issues Ltd is a UK company whose founder managed busy local businesses for more than 15 years. It builds websites for local businesses of every kind and helps them get found.</p></details>
+  <details><summary>How do I start?</summary><p>Send a WhatsApp message with your business name, or book a chat. That is all we need to build your first version.</p></details>
+</section>
+
+<section class="end">
+  <h2>Curious what yours <em>would look like?</em></h2>
+  <div class="btns"><a class="pill dark" href="https://wa.me/447404735267?text=Hi%2C%20please%20show%20me%20a%20website%20for%20my%20business.%20We%20are%3A%20">Show me my website</a><a class="pill line" href="https://calendar.app.google/gsEyVw731jEvTGPy9">Book a chat</a></div>
+</section>
+</div>
+<footer>Teething Issues Ltd · Company number 17496042 · <a href="/privacy/">Privacy</a></footer>
+<!-- visit-tracker -->
+<script>(function(){
+  // "It's us" switch: open any page with ?internal=1 once on each device and our own visits stop being counted (?internal=0 undoes it).
+  try{var Q=location.search;if(/[?&]internal=1(&|$)/.test(Q))localStorage.setItem("ti_internal","1");if(/[?&]internal=0(&|$)/.test(Q))localStorage.removeItem("ti_internal");if(localStorage.getItem("ti_internal")==="1")return}catch(x){}
+  // Cookie-free visit counter: time on page, how far people scroll and what they tap. No cookies, nothing personal.
+  // v = random number for this browser tab only (sessionStorage, gone when the tab closes) so one visit's pages can be joined up; e = sites linked out to.
+  var t0=Date.now(),maxS=0,taps=[],outs=[],sent=false,v="",n=0;
+  try{var ss=sessionStorage;v=ss.getItem("vt_id")||Math.random().toString(36).slice(2,10);ss.setItem("vt_id",v);n=(+ss.getItem("vt_n")||0)+1;ss.setItem("vt_n",n)}catch(x){}
+  function label(a){var h=a.getAttribute("href")||"";if(a.getAttribute("data-t"))return a.getAttribute("data-t");
+    if(h.indexOf("tel:")===0)return "call";if(/calendar\.app\.google|cal\.com|\/book/.test(h))return "book";
+    if(/skool\.com/.test(h))return "join";if(/stripe\.com|buy\.|checkout/.test(h))return "pay";if(h.indexOf("mailto:")===0)return "email";
+    return "link:"+(a.textContent||"").trim().slice(0,22)}
+  addEventListener("scroll",function(){var h=document.documentElement;var p=Math.round(100*(h.scrollTop+innerHeight)/h.scrollHeight);if(p>maxS)maxS=p},{passive:true});
+  document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a,button,[data-t]");if(a&&a.id!=="ck-y"&&a.id!=="ck-n"){taps.push(label(a));if(a.hostname&&a.hostname!==location.hostname&&outs.length<10)outs.push(a.hostname.replace(/^www\./,"").slice(0,30))}},true);
+  function send(){if(sent)return;sent=true;var q=new URLSearchParams(location.search),h=location.hostname.replace(/^www\./,"");
+    var b=JSON.stringify({p:(h==="teethingissues.com"?"":h)+location.pathname,s:Math.round((Date.now()-t0)/1000),d:maxS,c:taps.slice(0,20),e:outs,v:v,n:n,k:q.get("utm_content")||"",
+      u:q.get("utm_campaign")||q.get("utm_source")||(q.get("fbclid")?"meta":""),r:(document.referrer||"").split("/")[2]||"",m:innerWidth<700?"m":"d"});
+    try{navigator.sendBeacon("https://invites.31-97-118-70.sslip.io/beacon",new Blob([b],{type:"text/plain"}))}catch(x){}}
+  document.addEventListener("change",function(e){var t=e.target;if(t&&t.type==="range"){var k="slider:"+(t.id||"x");if(taps.indexOf(k)<0)taps.push(k)}},true);addEventListener("pagehide",send);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")send()});
+})();</script>
+</body>
+</html>
