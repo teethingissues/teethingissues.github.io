@@ -395,7 +395,7 @@ nav.site{position:sticky}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){err.textContent="Please enter a valid email address.";$("v-email").focus();return}
     if(!$("v-consent").checked){err.textContent="Please tick the first box so we can email you your free report.";return}
     btn.disabled=true;btn.textContent="Sending…";
-    var summary="Visibility check | Practice: "+$("v-practice").value.trim()+" | Name: "+$("v-name").value.trim()+" | Website: "+$("v-site").value.trim()+" | Town: "+$("v-town").value.trim()+" | More of: "+($("v-more").value.trim()||"-")+" | Marketing: "+($("v-mkt").checked?"YES":"no")+" | Page: chatgpt-guide";
+    var summary="Visibility check | Practice: "+$("v-practice").value.trim()+" | Name: "+$("v-name").value.trim()+" | Website: "+$("v-site").value.trim()+" | Town: "+$("v-town").value.trim()+" | More of: "+($("v-more").value.trim()||"-")+" | Marketing: "+($("v-mkt").checked?"YES":"no")+" | Page: chatgpt-guide | At: "+new Date().toISOString();  /* 7 Dec: every press is a new request, even with the same details */
     fetch("https://ti-waitlist.teethingissues.workers.dev",{method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({email:email,name:$("v-name").value.trim(),issues:summary.slice(0,600),consent:true,website:$("website").value,source:"guide-chatgpt"})})
     .then(function(r){if(!r.ok)throw 0;f.hidden=true;$("v-ok").hidden=false;$("v-ok").scrollIntoView({behavior:"smooth",block:"center"})})
